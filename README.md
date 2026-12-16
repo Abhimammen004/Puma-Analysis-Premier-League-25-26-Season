@@ -12,7 +12,7 @@ Link:https://public.tableau.com/app/profile/abhishek.mathew4132/viz/PL2526/Dashb
 
 - `PumaPL2526.csv`: 517 players from 20 clubs, with Player, Team, Position, Minutes, Goals, Assists, Expected Goals and Rating
 - Covers the 2025-26 season up to gameweek 31
-- Source: [add data source name and link]
+
 - `Kit Brands of Teams in EPL.csv`: each club's kit supplier, added by hand from public web lists. Please check against club websites.
 
 ## Key findings
