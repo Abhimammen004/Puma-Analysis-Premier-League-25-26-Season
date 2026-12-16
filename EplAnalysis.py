@@ -4,7 +4,7 @@ Premier League 2025-26 (to gameweek 31): player, team and kit brand analysis.
 Files needed in the same folder:
     PumaPL2526.csv    player data (Player, Team, Position, Minutes, Goals,
                       Assists, Expected Goals, Rating)
-    kit_brands.csv    one row per club: Team, Kit Brand
+  Kit Brands of Teams in EPL.csv    one row per club: Team, Kit Brand
 
 Run:  python pl_analysis.py
 Needs: pip install pandas matplotlib
@@ -16,7 +16,7 @@ import matplotlib.pyplot as plt
 
 # ---------------------------------------------------------------- 1. LOAD
 players = pd.read_csv("PumaPL2526.csv", encoding="utf-8-sig")
-kits = pd.read_csv("kit_brands.csv")
+kits = pd.read_csv("Kit Brands of Teams in EPL.csv")
 df = players.merge(kits, on="Team", how="left", validate="many_to_one")
 
 # Checks: stop early if the data is not what we expect
