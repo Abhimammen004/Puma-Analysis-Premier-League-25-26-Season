@@ -4,6 +4,8 @@ Which players and clubs stand out after 31 gameweeks, which teams scored more or
 
 **Tableau dashboard:** [View on Tableau Public]([PASTE-YOUR-TABLEAU-LINK-HERE](https://public.tableau.com/app/profile/abhishek.mathew4132/viz/PL2526/Dashboard?publish=yes))
 
+Link:https://public.tableau.com/app/profile/abhishek.mathew4132/viz/PL2526/Dashboard?publish=yes
+
 ![Python dashboard](Premeir%20League%202526%20Analysis%20Dashboard.png)
 
 ## Data
